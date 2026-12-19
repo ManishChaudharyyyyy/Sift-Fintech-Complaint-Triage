@@ -1,0 +1,77 @@
+rules:
+  Critical:
+    route_to: "Fraud & Security Team"
+    sla_hours: 1
+    actions:
+      - action_type: "alert_team"
+        target: "fraud_team"
+        description: "High priority security incident alerted to Fraud & Security Team"
+        requires_approval: false
+      - action_type: "queue_priority"
+        target: "top_of_queue"
+        description: "Moved to top of queue"
+        requires_approval: false
+      - action_type: "send_message"
+        template: "we_are_on_it"
+        description: "Sent immediate acknowledgment: 'We are actively investigating this urgent matter'"
+        requires_approval: false
+      - action_type: "start_timer"
+        duration_hours: 1
+        description: "Started 1-hour SLA countdown"
+        requires_approval: false
+      - action_type: "suggest_account_action"
+        action: "freeze_account"
+        description: "Suggested temporary account/mandate freeze"
+        requires_approval: true
+
+  High:
+    route_to: "Payments Operations"
+    sla_hours: 24
+    actions:
+      - action_type: "route_ticket"
+        target: "payments_team"
+        description: "Routed to Payments Operations queue"
+        requires_approval: false
+      - action_type: "send_message"
+        template: "payment_investigation_ack"
+        description: "Sent acknowledgment: 'Payment investigation initiated'"
+        requires_approval: false
+      - action_type: "start_timer"
+        duration_hours: 24
+        description: "Started 24-hour SLA countdown"
+        requires_approval: false
+
+  Medium:
+    route_to: "Customer Support"
+    sla_hours: 72
+    actions:
+      - action_type: "route_ticket"
+        target: "support_team"
+        description: "Routed to Customer Support queue"
+        requires_approval: false
+      - action_type: "send_template"
+        template: "refund_timeline"
+        description: "Sent automated refund & timeline guide"
+        requires_approval: false
+      - action_type: "start_timer"
+        duration_hours: 72
+        description: "Started 3-day SLA countdown"
+        requires_approval: false
+
+  Low:
+    route_to: "Auto-Resolution"
+    sla_hours: 120
+    actions:
+      - action_type: "send_message"
+        template: "faq_feedback_reply"
+        description: "Sent automated FAQ / feedback appreciation response"
+        requires_approval: false
+      - action_type: "auto_close"
+        description: "Auto-closed routine query"
+        requires_approval: false
+
+safety_gates:
+  auto_close_min_p_low: 0.85
+  confidence_threshold: 0.60
+  top_two_margin_threshold: 0.15
+  sla_escalation_ratio: 0.80

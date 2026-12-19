@@ -1,0 +1,50 @@
+{
+  "iterations": 100,
+  "sample_size": 637,
+  "assumptions": {
+    "mean_arrival_interval_minutes": 2.0,
+    "handling_time_minutes": 4.0,
+    "agents": 2,
+    "priority_uses_predicted_severity": true,
+    "evaluation_uses_test_labels_for_critical_wait": true,
+    "medium_template_assumes_no_customer_reply": true
+  },
+  "arrival_order": {
+    "avg_critical_wait_mean": 23.94,
+    "avg_critical_wait_range": [
+      5.63,
+      57.82
+    ],
+    "p95_critical_wait_mean": 49.77,
+    "p95_critical_wait_range": [
+      12.88,
+      127.28
+    ],
+    "human_opened_mean": 637.0,
+    "auto_handled_mean": 0.0,
+    "auto_handled_share_pct": 0.0,
+    "critical_auto_handled_mean": 0.0,
+    "sla_breaches_mean": 16.1
+  },
+  "sift_priority": {
+    "avg_critical_wait_mean": 0.71,
+    "avg_critical_wait_range": [
+      0.42,
+      1.14
+    ],
+    "p95_critical_wait_mean": 3.17,
+    "p95_critical_wait_range": [
+      2.39,
+      5.48
+    ],
+    "human_opened_mean": 377.0,
+    "auto_handled_mean": 260.0,
+    "auto_handled_share_pct": 40.8,
+    "critical_auto_handled_mean": 0.0,
+    "sla_breaches_mean": 0.0
+  },
+  "impact": {
+    "critical_wait_reduction_pct": 97.0,
+    "workload_reduction_pct": 40.8
+  }
+}

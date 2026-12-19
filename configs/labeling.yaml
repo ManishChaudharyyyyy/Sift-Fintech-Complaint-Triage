@@ -1,0 +1,55 @@
+# Configuration for CFPB Proxy Severity Labeling
+critical:
+  issue_keywords:
+    - "fraud"
+    - "scam"
+    - "unauthorized"
+    - "identity theft"
+    - "hacked"
+  narrative_keywords:
+    - "lawyer"
+    - "attorney"
+    - "sue"
+    - "legal action"
+    - "court"
+    - "police"
+    - "regulator"
+    - "rbi"
+    - "cfpb"
+    - "fbi"
+    - "ombudsman"
+
+high:
+  issue_keywords:
+    - "not available when promised"
+    - "funds not received"
+    - "unable to access"
+    - "frozen"
+    - "account closed"
+  narrative_keywords:
+    - "repeatedly"
+    - "third time"
+    - "multiple times"
+    - "several times"
+    - "weeks"
+    - "months"
+
+medium:
+  issue_keywords:
+    - "fee"
+    - "fees"
+    - "refund"
+    - "refunds"
+    - "dispute"
+    - "disputes"
+    - "transaction"
+    - "charge"
+    - "cashback"
+
+elevation:
+  raise_on_monetary_relief: true
+  company_response_trigger: "closed with monetary relief"
+
+sampling:
+  target_per_class: 3000
+  random_seed: 42

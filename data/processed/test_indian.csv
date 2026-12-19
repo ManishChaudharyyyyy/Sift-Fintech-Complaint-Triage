@@ -1,0 +1,38 @@
+raw_text,cleaned_text,severity,language,source,weight
+Add a reminder before my recurring bills are due.,add a reminder before my recurring bills are due.,Low,english,indian,1.0
+Please add an option to split bills with friends.,please add an option to split bills with friends.,Low,english,indian,1.0
+"Mobile recharge do baar charge hua, dusre ka refund abhi pending hai","mobile recharge do baar charge hua, dusre ka refund abhi pending hai",Medium,hinglish,indian,1.0
+"I will go to consumer court and file an FIR, you ignored my fraud complaint for ten days.","i will go to consumer court and file an fir, you ignored my fraud complaint for ten days.",Critical,english,indian,1.0
+Support ne kisi aur ko mere account ke last four digits bata diye aur unhone profile le li,support ne kisi aur ko mere account ke last four digits bata diye aur unhone profile le li,Critical,hinglish,indian,1.0
+Annual charge was deducted from my card though I was told the card is free.,annual charge was deducted from my card though i was told the card is free.,Medium,english,indian,1.0
+"Money went to a wrong beneficiary because of an app bug, please stop the transfer today.","money went to a wrong beneficiary because of an app bug, please stop the transfer today.",High,english,indian,1.0
+Scratch card jeeta dikha raha hai par paisa wallet mein nahi aaya,scratch card jeeta dikha raha hai par paisa wallet mein nahi aaya,Medium,hinglish,indian,1.0
+"Wallet frozen since Monday. I have Rs 38,000 inside and no one is giving me a reason.","wallet frozen since monday. i have rs 38,000 inside and no one is giving me a reason.",High,english,indian,1.0
+Statement download mein der ho rahi hai aur mujhe tax filing ke liye chahiye,statement download mein der ho rahi hai aur mujhe tax filing ke liye chahiye,Medium,hinglish,indian,1.0
+"Auto-pay deducted my EMI but the loan portal says it is not received, a penalty is coming.","auto-pay deducted my emi but the loan portal says it is not received, a penalty is coming.",High,english,indian,1.0
+"Teen din se login nahi ho raha, password reset link kaam nahi kar raha aur paisa andar hai","teen din se login nahi ho raha, password reset link kaam nahi kar raha aur paisa andar hai",High,hinglish,indian,1.0
+"Please keep the refund tracking page, it is very helpful.","please keep the refund tracking page, it is very helpful.",Low,english,indian,1.0
+"Cashout request approve hui par 12,500 rupaye bank mein kabhi nahi aaye","cashout request approve hui par 12,500 rupaye bank mein kabhi nahi aaye",High,hinglish,indian,1.0
+"20,000 ka bank transfer chaar din pehle kiya tha, abhi tak beneficiary ko nahi mila","20,000 ka bank transfer chaar din pehle kiya tha, abhi tak beneficiary ko nahi mila",High,hinglish,indian,1.0
+"Fastag recharge 1500 kat gaya par balance nahi aaya, toll par double charge ho raha hai","fastag recharge 1500 kat gaya par balance nahi aaya, toll par double charge ho raha hai",High,hinglish,indian,1.0
+Profile photo kaise badlun,profile photo kaise badlun,Low,hinglish,indian,1.0
+"Great service, the last payment was instant. Thank you.","great service, the last payment was instant. thank you.",Low,english,indian,1.0
+"Cashback shown as pending in the app for 15 days, normally it comes in 2.","cashback shown as pending in the app for 15 days, normally it comes in 2.",Medium,english,indian,1.0
+Har mahine ka kharcha summary app mein hona chahiye,har mahine ka kharcha summary app mein hona chahiye,Low,hinglish,indian,1.0
+"I was charged twice for the same electricity bill, one payment needs to be refunded.","i was charged twice for the same electricity bill, one payment needs to be refunded.",Medium,english,indian,1.0
+Referral bonus for my friend joining has not been credited.,referral bonus for my friend joining has not been credited.,Medium,english,indian,1.0
+Someone changed my registered mobile number and emptied my wallet within minutes.,someone changed my registered mobile number and emptied my wallet within minutes.,Critical,english,indian,1.0
+App mein address update kiya par ek hafte baad bhi purana dikha raha hai,app mein address update kiya par ek hafte baad bhi purana dikha raha hai,Medium,hinglish,indian,1.0
+Purani history mein transaction search thoda slow hai,purani history mein transaction search thoda slow hai,Low,hinglish,indian,1.0
+Dark mode ka option mil jaye to maza aa jaye,dark mode ka option mil jaye to maza aa jaye,Low,hinglish,indian,1.0
+How do I change my registered email id?,how do i change my registered email id,Low,english,indian,1.0
+"Wallet se linked salary account hold par hai, kuch nikal nahi sakta","wallet se linked salary account hold par hai, kuch nikal nahi sakta",High,hinglish,indian,1.0
+Strangers are calling me with my full name and transaction history. This looks like a data breach.,strangers are calling me with my full name and transaction history. this looks like a data breach.,Critical,english,indian,1.0
+My Aadhaar and KYC details showed up in a spam message. Your app has leaked my personal data.,my aadhaar and kyc details showed up in a spam message. your app has leaked my personal data.,Critical,english,indian,1.0
+"I sent Rs 15,000 to my landlord, it was debited from me and not credited to him, and rent is due today.","i sent rs 15,000 to my landlord, it was debited from me and not credited to him, and rent is due today.",High,english,indian,1.0
+"Dus din se fraud complaint pe koi jawab nahi, ab consumer court aur FIR dono karunga","dus din se fraud complaint pe koi jawab nahi, ab consumer court aur fir dono karunga",Critical,hinglish,indian,1.0
+"Merchant payment shows success on my side but the shop did not get it, they are refusing the order.","merchant payment shows success on my side but the shop did not get it, they are refusing the order.",High,english,indian,1.0
+"Meri biwi ke linked account se 5000 ka transfer hua jo humne nahi kiya, fraud ki jaanch karo","meri biwi ke linked account se 5000 ka transfer hua jo humne nahi kiya, fraud ki jaanch karo",Critical,hinglish,indian,1.0
+"Refund tracking page rakhiye, bahut kaam ka hai","refund tracking page rakhiye, bahut kaam ka hai",Low,hinglish,indian,1.0
+"Ek merchant ko 7500 rupaye gaye jahan main kabhi gaya hi nahi, ye unauthorized transaction hai","ek merchant ko 7500 rupaye gaye jahan main kabhi gaya hi nahi, ye unauthorized transaction hai",Critical,hinglish,indian,1.0
+Pichle 3 payments ke points rewards mein add nahi hue,pichle 3 payments ke points rewards mein add nahi hue,Medium,hinglish,indian,1.0

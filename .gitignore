@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.matplotlib_cache/
+
+# Local application state and logs
+*.db
+*.db-shm
+*.db-wal
+*.log
+tmp/
+
+# JavaScript
+frontend/node_modules/
+frontend/dist/
+
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

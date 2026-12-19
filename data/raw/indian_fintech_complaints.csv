@@ -1,0 +1,243 @@
+id,complaint,severity,language,category
+IN001,"Bina meri permission ke auto-debit mandate bana aur 12,000 rupaye kat gaye",Critical,hinglish,unauthorized
+IN002,"Fastag recharge 1500 kat gaya par balance nahi aaya, toll par double charge ho raha hai",High,hinglish,stuck_payment
+IN003,If my money is not returned within 48 hours I will complain to the RBI Ombudsman.,Critical,english,legal
+IN004,"Payment for my exam fee was debited but the portal shows unpaid, last date is today.",High,english,stuck_payment
+IN005,"Recharge fail hua, paise kat gaye aur 24 ghante baad bhi refund nahi aaya",High,hinglish,stuck_payment
+IN006,Can I link two bank accounts to the same wallet?,Low,english,query
+IN007,What are your customer support hours?,Low,english,query
+IN008,Rs 499 subscription got deducted two times this month.,Medium,english,double_charge
+IN009,Support agent ne bahut tameez se baat ki aur meri problem jaldi suljha di,Low,hinglish,feedback
+IN010,"Password reset ka mail aaya jo maine maanga hi nahi, ab login nahi ho raha aur paisa nikal raha hai",Critical,hinglish,account_takeover
+IN011,Scratch card reward shows as won but the amount never came to my wallet.,Medium,english,cashback
+IN012,Splash screen takes a few seconds to load on my old phone.,Low,english,app
+IN013,I will complain to NPCI and RBI both. Four days now and no action on my stolen money.,Critical,english,legal
+IN014,"Money went to a wrong beneficiary because of an app bug, please stop the transfer today.",High,english,stuck_payment
+IN015,"Bank mein withdrawal ek hafte se processing mein atka hai, 27,000 rupaye phase hue hain",High,hinglish,account_blocked
+IN016,Annual charge was deducted from my card though I was told the card is free.,Medium,english,fee
+IN017,I have filed a complaint on the national cyber crime portal and will name your company in it.,Critical,english,legal
+IN018,Merchant confirmed the refund of Rs 899 but it has not shown in my wallet.,Medium,english,refund
+IN019,"The pay button colour is confusing, I tapped the wrong one once.",Low,english,ui
+IN020,An option to hide the balance on the home screen would be useful.,Low,english,feature
+IN021,Pichle hafte ke offer ka 150 rupaye cashback abhi tak nahi aaya,Medium,hinglish,cashback
+IN022,App mein address update kiya par ek hafte baad bhi purana dikha raha hai,Medium,hinglish,delay
+IN023,"Wallet frozen since Monday. I have Rs 38,000 inside and no one is giving me a reason.",High,english,account_blocked
+IN024,My refund for a cancelled order has been pending for 8 days.,Medium,english,refund
+IN025,Points from my last 3 payments were not added to my rewards.,Medium,english,cashback
+IN026,Registered email id kaise badalte hain,Low,hinglish,query
+IN027,"Withdrawal to my bank has been stuck at processing for a week, Rs 27,000 is locked.",High,english,account_blocked
+IN028,The font in the transaction history is too small to read.,Low,english,ui
+IN029,Search in transactions is slightly slow with a long history.,Low,english,ui
+IN030,8400 ka reversal das working days baad bhi mere bank mein nahi aaya,High,hinglish,stuck_payment
+IN031,Recurring bills ki due date se pehle reminder ka option add kijiye,Low,hinglish,feature
+IN032,Money was deducted from my account and the transaction has shown pending since yesterday.,High,english,stuck_payment
+IN033,"Merchant payment shows success on my side but the shop did not get it, they are refusing the order.",High,english,stuck_payment
+IN034,Profile photo kaise badlun,Low,hinglish,query
+IN035,"Last warning. Refund my Rs 60,000 or I will approach the cyber crime police and the media.",Critical,english,legal
+IN036,Statement download mein der ho rahi hai aur mujhe tax filing ke liye chahiye,Medium,hinglish,delay
+IN037,"Ye teesri baar mail kar raha hoon failed transfer ke baare mein, koi reply nahi aaya",High,hinglish,repeat
+IN038,Support told someone else the last four digits of my account and they took over my profile.,Critical,english,account_takeover
+IN039,App aaj home screen par thoda slow chal raha hai,Low,hinglish,app
+IN040,"App ke bug se galat beneficiary ko paise chale gaye, aaj hi transfer rokiye",High,hinglish,stuck_payment
+IN041,Chargeback request has been open for 3 weeks and no one has given me an update.,Medium,english,refund
+IN042,I am speaking to my lawyer and will take legal action over the stolen funds.,Critical,english,legal
+IN043,Balance check karne ke liye ek widget de dijiye,Low,hinglish,feature
+IN044,"Mere account se 5000 rupaye kat gaye bina kisi OTP ke, ye fraud hai",Critical,hinglish,unauthorized
+IN045,"Aakhri chetavni, 60,000 wapas karo warna cyber crime police aur media ke paas jaunga",Critical,hinglish,legal
+IN046,Dark mode ka option mil jaye to maza aa jaye,Low,hinglish,app
+IN047,"20,000 ka bank transfer chaar din pehle kiya tha, abhi tak beneficiary ko nahi mila",High,hinglish,stuck_payment
+IN048,"Sending a reminder, the issue with my blocked wallet is still open after two weeks.",High,english,repeat
+IN049,"A fake support agent called me, I shared the OTP and Rs 25,000 got transferred out. Freeze my account now.",Critical,english,scam
+IN050,"Scan and pay kholte waqt ek baar app crash hua, restart ke baad theek chala",Low,hinglish,app
+IN051,"Yaad dila raha hoon, blocked wallet ka issue do hafte baad bhi open hai",High,hinglish,repeat
+IN052,"Mera SIM swap hua aur aapki app ne chor ko PIN reset karne diya, 80,000 rupaye chori",Critical,hinglish,unauthorized
+IN053,"I approved a collect request that was promised as a refund and lost Rs 9,800. This is a scam.",Critical,english,scam
+IN054,"I was charged twice for the same electricity bill, one payment needs to be refunded.",Medium,english,double_charge
+IN055,"Rs 4,200 got debited for a UPI payment but the receiver says nothing arrived.",High,english,stuck_payment
+IN056,My account was hacked. A new device logged in and sent all my balance to unknown IDs.,Critical,english,account_takeover
+IN057,"An auto-debit mandate was created on my account without my consent and Rs 12,000 has been taken.",Critical,english,unauthorized
+IN058,"Bank transfer of Rs 20,000 initiated 4 days ago, still not credited to the beneficiary.",High,english,stuck_payment
+IN059,"Cashout request approve hui par 12,500 rupaye bank mein kabhi nahi aaye",High,hinglish,stuck_payment
+IN060,Dost ko join karwane ka referral bonus credit nahi hua,Medium,hinglish,cashback
+IN061,Late fee was added to my bill even though I paid before the due date.,Medium,english,fee
+IN062,How do I change my registered email id?,Low,english,query
+IN063,"App mein account restricted likha hai, hospital ki fees ke liye paisa chahiye, jaldi madad karo",High,hinglish,account_blocked
+IN064,How do I download the monthly statement?,Low,english,query
+IN065,Someone changed my registered mobile number and emptied my wallet within minutes.,Critical,english,account_takeover
+IN066,Cancelled order ka refund 8 din se pending hai,Medium,hinglish,refund
+IN067,Monthly statement kaise download karun,Low,hinglish,query
+IN068,Insurance premium payment was debited but the policy is not activated and the due date is tomorrow.,High,english,stuck_payment
+IN069,"KYC baar baar fail ho rahi hai aur account lock hai, bill pay nahi kar paa raha",High,hinglish,account_blocked
+IN070,"Refund went to my old bank account which is closed, please resend to the new one.",Medium,english,refund
+IN071,Promo code gave no discount although the offer page said it applies.,Medium,english,cashback
+IN072,KYC team bankar logon ne screen share app install karwayi aur mera account khali kar diya,Critical,hinglish,scam
+IN073,Insurance premium kat gaya par policy active nahi hui aur kal last date hai,High,hinglish,stuck_payment
+IN074,"Notifications kabhi kabhi der se aate hain, koi jaldi nahi hai",Low,hinglish,app
+IN075,"Rs 3,150 was debited twice for one failed bill payment and the bill is still unpaid.",High,english,failed_debit
+IN076,"Anjaan log mera poora naam aur transaction history bol kar call kar rahe hain, data breach lagta hai",Critical,hinglish,data_leak
+IN077,"Someone used my card on your platform for an international purchase I never made, Rs 31,200 gone.",Critical,english,fraud
+IN078,"UPI says transaction declined, but Rs 9,999 left my bank account.",High,english,stuck_payment
+IN079,Debit card se paise add karne par koi charge lagta hai kya,Low,hinglish,query
+IN080,"Wallet top-up of Rs 5,000 is debited from my bank but my wallet balance has not updated.",High,english,stuck_payment
+IN081,"Mera account hack ho gaya hai, naye device se login hua aur balance transfer ho gaya",Critical,hinglish,account_takeover
+IN082,"Rs 18,000 was debited from my wallet and I never authorised it. This is fraud.",Critical,english,unauthorized
+IN083,Dosto ke saath bill split karne ka option jod dijiye,Low,hinglish,feature
+IN084,"Loving the new design, much cleaner than before.",Low,english,feedback
+IN085,Is there a charge for adding money from a debit card?,Low,english,query
+IN086,"Mera Aadhaar aur KYC detail kisi spam message mein dikh rahi hai, aapki app se data leak hua hai",Critical,hinglish,data_leak
+IN087,"Ek hi bijli bill ke liye do baar paise kat gaye, ek payment wapas chahiye",Medium,hinglish,double_charge
+IN088,Purani history mein transaction search thoda slow hai,Low,hinglish,ui
+IN089,"Fastag recharge of Rs 1,500 deducted but balance not added, the toll gate is charging me double.",High,english,stuck_payment
+IN090,"Fake customer care se call aaya, OTP share kar diya aur 25000 rupaye chale gaye, account abhi freeze karo",Critical,hinglish,scam
+IN091,Add a reminder before my recurring bills are due.,Low,english,feature
+IN092,"Wallet se bank transfer par galat processing fee lagi, offer mein to free tha",Medium,hinglish,fee
+IN093,"Teen din se login nahi ho raha, password reset link kaam nahi kar raha aur paisa andar hai",High,hinglish,account_blocked
+IN094,Due date se pehle pay kiya phir bhi bill mein late fee jod diya,Medium,hinglish,fee
+IN095,App update ke baad main login nahi kar pa raha aur OTP aa hi nahi raha,High,hinglish,account_blocked
+IN096,How can I update my profile photo?,Low,english,query
+IN097,Home screen par balance chhupane ka option hona chahiye,Low,hinglish,feature
+IN098,Kisi ne mera registered number badal diya aur wallet ka sara paisa nikal liya,Critical,hinglish,account_takeover
+IN099,Statement download is delayed and I need it for my tax filing.,Medium,english,delay
+IN100,Limit ke baare mein simple sawaal ka jawab 5 din baad aaya,Medium,hinglish,delay
+IN101,"Merchant payment meri taraf success dikha raha hai par dukaan ko nahi mila, wo order cancel kar rahe hain",High,hinglish,stuck_payment
+IN102,"Meri biwi ke linked account se 5000 ka transfer hua jo humne nahi kiya, fraud ki jaanch karo",Critical,hinglish,unauthorized
+IN103,"Galat refund aaya, maine 1200 diye aur 1000 wapas mile",Medium,hinglish,refund
+IN104,Offer page pe likha tha lekin promo code se discount nahi mila,Medium,hinglish,cashback
+IN105,My salary account linked to the wallet is on hold and I cannot withdraw anything.,High,english,account_blocked
+IN106,"Refund was promised in 3 to 5 days, it has been 12. Please update me.",Medium,english,refund
+IN107,Support agent was polite and solved my doubt quickly.,Low,english,feedback
+IN108,"My phone recharge was charged twice, the second one is still pending refund.",Medium,english,double_charge
+IN109,"Chargeback request teen hafte se khuli hai, koi update nahi de raha",Medium,hinglish,refund
+IN110,Merchant ne 899 ka refund confirm kiya par mere wallet mein nahi aaya,Medium,hinglish,refund
+IN111,"Another user's transaction history is visible in my app. Serious privacy breach, fix it immediately.",Critical,english,data_leak
+IN112,"Wrong amount was refunded, I paid Rs 1,200 and got back Rs 1,000.",Medium,english,refund
+IN113,UPI mein declined dikha par 9999 rupaye bank se nikal gaye,High,hinglish,stuck_payment
+IN114,Har mahine ka kharcha summary app mein hona chahiye,Low,hinglish,feature
+IN115,The app is a bit slow on the home screen today.,Low,english,app
+IN116,"Card par 1250 ka duplicate transaction hua hai, ek reverse karna hai",Medium,hinglish,double_charge
+IN117,I was charged a Rs 25 convenience fee that was not shown before I paid.,Medium,english,fee
+IN118,My account has been blocked without any notice and I cannot access my money.,High,english,account_blocked
+IN119,"Naya design pasand aaya, pehle se kaafi saaf hai",Low,hinglish,feedback
+IN120,Aapke customer support ke time kya hain,Low,hinglish,query
+IN121,"Aapke QR par merchant ne payment le liya aur gayab ho gaya, fake QR scam lagta hai, 15,400 gaye",Critical,hinglish,scam
+IN122,Maine cyber crime portal par shikayat daal di hai aur aapki company ka naam bhi likhunga,Critical,hinglish,legal
+IN123,The Rs 150 cashback from last week's offer is still missing.,Medium,english,cashback
+IN124,"Please keep the refund tracking page, it is very helpful.",Low,english,feedback
+IN125,"My KYC upgrade request is pending for 6 days, the limit is still low.",Medium,english,delay
+IN126,Cancelled flight ka 6200 rupaye abhi tak wapas nahi aaya,Medium,hinglish,refund
+IN127,"Bank se wallet mein 5000 add kiye, bank se kat gaye par wallet balance update nahi hua",High,hinglish,stuck_payment
+IN128,GST on my transaction looks too high compared to the last time.,Medium,english,fee
+IN129,"I sent Rs 15,000 to my landlord, it was debited from me and not credited to him, and rent is due today.",High,english,stuck_payment
+IN130,Purane phone par splash screen load hone mein kuch second lagte hain,Low,hinglish,app
+IN131,It would help to have a monthly spending summary in the app.,Low,english,feature
+IN132,"Ek merchant ko 7500 rupaye gaye jahan main kabhi gaya hi nahi, ye unauthorized transaction hai",Critical,hinglish,unauthorized
+IN133,Dark mode would be really nice to have.,Low,english,app
+IN134,"Pichle paanch baar ticket kholi, har baar bina solve kiye band kar di gayi",High,hinglish,repeat
+IN135,Referral bonus for my friend joining has not been credited.,Medium,english,cashback
+IN136,"App crashed once when I opened scan and pay, worked fine after restart.",Low,english,app
+IN137,"Har mahine statement mein SMS charges aa rahe hain, samjhaiye",Medium,hinglish,fee
+IN138,"Loan app wale mere contacts se blackmail kar rahe hain, ye data aapke platform se gaya",Critical,hinglish,scam
+IN139,"A merchant on your QR took my payment and vanished. I think it is a fake QR scam, Rs 15,400 lost.",Critical,english,scam
+IN140,Scratch card jeeta dikha raha hai par paisa wallet mein nahi aaya,Medium,hinglish,cashback
+IN141,"Phir se likh raha hoon, mere 6000 abhi bhi atke hain aur team wahi documents maang rahi hai",High,hinglish,repeat
+IN142,"Cannot log in for 3 days, the password reset link is not working and my funds are inside.",High,english,account_blocked
+IN143,Basic KYC wallet ki daily transaction limit kitni hoti hai,Low,hinglish,query
+IN144,Card free bataya gaya tha phir bhi annual charge kat gaya,Medium,hinglish,fee
+IN145,I got a password reset mail I did not ask for and now I cannot log in. Money is moving out.,Critical,english,account_takeover
+IN146,"Called customer care four times, each agent says wait 48 hours and nothing has happened.",High,english,repeat
+IN147,Sometimes the keyboard covers the amount box while typing.,Low,english,app
+IN148,"Duplicate transaction on my card for Rs 1,250, one of them needs reversal.",Medium,english,double_charge
+IN149,This is my third email about the failed transfer and nobody has replied.,High,english,repeat
+IN150,"KYC upgrade request 6 din se pending hai, limit abhi bhi kam hai",Medium,hinglish,delay
+IN151,Mera account galti se band ho gaya aur balance wapas nahi mila,High,hinglish,account_blocked
+IN152,Cashback offers are good but I wish they ran more often.,Low,english,feedback
+IN153,Promotional messages kaise band karun,Low,hinglish,query
+IN154,Bank account linking has been in verification for four days.,Medium,english,delay
+IN155,"Mere card se international purchase hua jo maine nahi kiya, 31,200 rupaye gaye",Critical,hinglish,fraud
+IN156,"My daughter's linked account shows a Rs 5,000 transfer neither of us made. Please investigate this fraud.",Critical,english,unauthorized
+IN157,"App says account restricted. I need this money for hospital fees, please help quickly.",High,english,account_blocked
+IN158,"Mere account mein bina bataye naya beneficiary add hua aur 22,000 rupaye bhej diye gaye",Critical,hinglish,fraud
+IN159,"Cashout request was approved but Rs 12,500 never reached my bank account.",High,english,stuck_payment
+IN160,"Makaan malik ko 15000 bheje, mere se kat gaye unko nahi mile, aaj rent ki last date hai",High,hinglish,stuck_payment
+IN161,"Dus din se fraud complaint pe koi jawab nahi, ab consumer court aur FIR dono karunga",Critical,hinglish,legal
+IN162,App mein payment fail dikha raha hai par bank se 2799 rupaye kat gaye,High,hinglish,stuck_payment
+IN163,Is mahine 499 ka subscription do baar kat gaya,Medium,hinglish,double_charge
+IN164,"Exam fees kat gayi par portal unpaid dikha raha hai, aaj last date hai",High,hinglish,stuck_payment
+IN165,"Great service, the last payment was instant. Thank you.",Low,english,feedback
+IN166,Statement layout is hard to read on small phones.,Low,english,ui
+IN167,My lawyer has drafted a notice against your company for negligence in the fraud on my account.,Critical,english,legal
+IN168,"Transaction history ka font bahut chhota hai, padhna mushkil hai",Low,hinglish,ui
+IN169,Rent payment ka fee do baar liya gaya jabki maine ek hi baar pay kiya,Medium,hinglish,double_charge
+IN170,"Recharge failed, money debited, and no refund came after the promised 24 hours.",High,english,stuck_payment
+IN171,Aapke payment page jaisa dikhne wale phishing link par 6300 rupaye gaye,Critical,hinglish,fraud
+IN172,"App mein cashback 15 din se pending dikha raha hai, aam taur par 2 din mein aata hai",Medium,hinglish,cashback
+IN173,Please add an option to split bills with friends.,Low,english,feature
+IN174,Fraudsters pretending to be your KYC team made me install a screen sharing app and drained my account.,Critical,english,scam
+IN175,"Mere app mein kisi aur user ki transaction history dikh rahi hai, bahut bada privacy breach hai",Critical,hinglish,data_leak
+IN176,Updated my address in the app but it still shows the old one after a week.,Medium,english,delay
+IN177,Paise kat gaye aur transaction kal se pending dikha raha hai,High,hinglish,stuck_payment
+IN178,Payment se pehle na dikhaye gaye 25 rupaye convenience fee kat liye,Medium,hinglish,fee
+IN179,Meri transaction par GST pichli baar se zyada lag raha hai,Medium,hinglish,fee
+IN180,I am locked out after the app update and the OTP is not coming to my number.,High,english,account_blocked
+IN181,"The money for my cancelled flight booking has not come back yet, Rs 6,200.",Medium,english,refund
+IN182,"There were 14 failed login alerts, then a successful login from another city, and my wallet is empty.",Critical,english,fraud
+IN183,"Mera account bina kisi notice ke block kar diya hai, apna paisa nahi nikal pa raha",High,hinglish,account_blocked
+IN184,"Raat ko teen UPI transaction hue jo maine kabhi nahi kiye, total 42,500 rupaye",Critical,hinglish,unauthorized
+IN185,Support replied after 5 days to a simple question about my limit.,Medium,english,delay
+IN186,"Auto-pay se EMI kat gayi par loan portal pe nahi pahunchi, penalty lagne wali hai",High,hinglish,failed_debit
+IN187,"I will go to consumer court and file an FIR, you ignored my fraud complaint for ten days.",Critical,english,legal
+IN188,"KYC verification keeps failing and my account is locked, I cannot pay my bills.",High,english,account_blocked
+IN189,Aur regional languages ka support add kar dijiye,Low,hinglish,feature
+IN190,"Rs 8,400 transfer reversal has not reached my bank even after 10 working days.",High,english,stuck_payment
+IN191,UPI se 4200 rupaye kat gaye par receiver ko nahi mile,High,hinglish,stuck_payment
+IN192,Loan app agents are blackmailing me with my contact list that was taken through your platform.,Critical,english,scam
+IN193,"Somvar se wallet freeze hai, usme 38,000 rupaye hain aur koi wajah nahi bata raha",High,hinglish,account_blocked
+IN194,Chhote phone par statement ka layout padhna mushkil hai,Low,hinglish,ui
+IN195,Cashback offers achhe hain par aur baar aane chahiye,Low,hinglish,feedback
+IN196,"Auto-pay deducted my EMI but the loan portal says it is not received, a penalty is coming.",High,english,failed_debit
+IN197,Where can I find my UPI ID in the app?,Low,english,query
+IN198,"Pay button ka rang confusing hai, ek baar galat button daba diya",Low,hinglish,ui
+IN199,Agar 48 ghante mein paisa wapas nahi mila to main RBI Ombudsman mein complaint karunga,Critical,hinglish,legal
+IN200,Please tell me how to turn off promotional messages.,Low,english,query
+IN201,Account closed by mistake and the balance has not been returned to me.,High,english,account_blocked
+IN202,Meri UPI ID app mein kahan milegi,Low,hinglish,query
+IN203,"Refund mere purane band bank account mein chala gaya, naye account mein dobara bhejo",Medium,hinglish,refund
+IN204,"Main apne vakil se baat kar raha hoon, chori hue paison par legal action loonga",Critical,hinglish,legal
+IN205,What is the daily transaction limit for a basic KYC wallet?,Low,english,query
+IN206,"Three UPI payments I did not make left my account last night, total Rs 42,500.",Critical,english,unauthorized
+IN207,"Writing again, my Rs 6,000 is still stuck and your team keeps asking for the same documents.",High,english,repeat
+IN208,"SMS charges appear on my statement every month, please explain.",Medium,english,fee
+IN209,"Customer care ko chaar baar call kiya, har agent bolta hai 48 ghante ruko, kuch nahi hua",High,hinglish,repeat
+IN210,"UPI PIN dale bina 14,900 rupaye nikal gaye, ye unauthorized hai",Critical,hinglish,unauthorized
+IN211,"Wallet se linked salary account hold par hai, kuch nikal nahi sakta",High,hinglish,account_blocked
+IN212,"Bahut badhiya service, pichla payment turant ho gaya, dhanyavaad",Low,hinglish,feedback
+IN213,Pichle 3 payments ke points rewards mein add nahi hue,Medium,hinglish,cashback
+IN214,Bank account linking chaar din se verification mein hai,Medium,hinglish,delay
+IN215,"Notifications arrive late sometimes, not urgent.",Low,english,app
+IN216,Pehle 14 baar login fail hua phir dusre shehar se login hua aur wallet khali ho gaya,Critical,hinglish,fraud
+IN217,Closing my account was requested a month ago and it is still open.,Medium,english,delay
+IN218,Kabhi kabhi typing ke waqt keyboard amount box ko dhak leta hai,Low,hinglish,app
+IN219,"Refund 3 se 5 din mein dena tha, 12 din ho gaye, update do",Medium,hinglish,refund
+IN220,"Wrong processing fee on my wallet to bank transfer, it should be free as per the offer.",Medium,english,fee
+IN221,"NPCI aur RBI dono mein shikayat karunga, chori hue paison par chaar din se koi action nahi",Critical,hinglish,legal
+IN222,Mere vakil ne aapki company ko laparwahi ka notice bana diya hai,Critical,hinglish,legal
+IN223,"A beneficiary was added to my account without my knowledge and Rs 22,000 was sent to it.",Critical,english,fraud
+IN224,My Aadhaar and KYC details showed up in a spam message. Your app has leaked my personal data.,Critical,english,data_leak
+IN225,Strangers are calling me with my full name and transaction history. This looks like a data breach.,Critical,english,data_leak
+IN226,Ek fail bill payment ke liye 3150 do baar kat gaye aur bill abhi bhi unpaid hai,High,hinglish,failed_debit
+IN227,Rent payment fee was taken twice though I paid only once.,Medium,english,double_charge
+IN228,"A SIM swap happened on my number and your app let the thief reset my PIN. Rs 80,000 stolen.",Critical,english,unauthorized
+IN229,"Cashback shown as pending in the app for 15 days, normally it comes in 2.",Medium,english,cashback
+IN230,Kya do bank account ek hi wallet se link ho sakte hain,Low,hinglish,query
+IN231,"Refund tracking page rakhiye, bahut kaam ka hai",Low,hinglish,feedback
+IN232,"Account band karne ki request ek mahine pehle di thi, abhi bhi khula hai",Medium,hinglish,delay
+IN233,"Money was withdrawn using my UPI PIN but I never entered it anywhere. Rs 14,900 unauthorized.",Critical,english,unauthorized
+IN234,Can you add support for more regional languages?,Low,english,feature
+IN235,"Refund ke naam par collect request aayi, maine approve kar di aur 9800 rupaye ka dhokha ho gaya",Critical,hinglish,scam
+IN236,Support ne kisi aur ko mere account ke last four digits bata diye aur unhone profile le li,Critical,hinglish,account_takeover
+IN237,"Payment failed on the app but my bank shows the amount debited. Rs 2,799 is stuck.",High,english,stuck_payment
+IN238,I have raised this ticket five times and every time it is closed without a fix.,High,english,repeat
+IN239,Please add a widget for a quick balance check.,Low,english,feature
+IN240,"Rs 7,500 debited at a merchant I have never visited. Unauthorized transaction, reverse it urgently.",Critical,english,unauthorized
+IN241,"I lost Rs 6,300 to a phishing link that looked exactly like your payment page.",Critical,english,fraud
+IN242,"Mobile recharge do baar charge hua, dusre ka refund abhi pending hai",Medium,hinglish,double_charge
